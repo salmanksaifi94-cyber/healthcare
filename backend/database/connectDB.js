@@ -2,6 +2,7 @@ import mongoose from "mongoose";
 
 const DEFAULT_LOCAL_URI = "mongodb://127.0.0.1:27017/hospitalmanagement";
 
+
 /**
  * Connects to MongoDB using MONGO_URI from the environment.
  * Falls back to a local MongoDB instance if MONGO_URI isn't set,
